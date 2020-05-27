@@ -1,1 +1,1 @@
-Test
+All documentation is licensed under the terms of the [GNU Free Documentation License v1.3](https://www.gnu.org/licenses/fdl-1.3.txt).
